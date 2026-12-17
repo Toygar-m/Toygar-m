@@ -16,15 +16,16 @@ let data;
 try { data = JSON.parse(await readFile(path.join(dir, 'data.json'), 'utf8')); } catch { data = sampleData(); }
 
 const THEMES = {
+  // Palette from arclude.com (dark site); light theme derived from its cream foreground.
   light: {
-    card: '#FBF3EC', border: '#EBDDD2', text: '#2B1416', muted: '#8C716D', empty: '#F0E3D9',
-    lv: ['#F0E3D9', '#F7C6C2', '#EE8D89', '#E5494E', '#E1141A'], accent: '#E1141A', onAccent: '#FFFFFF',
-    langs: ['#E1141A', '#F0716F', '#F7B5B1', '#7A2A2D', '#B89A94', '#E3D3C8'],
+    card: '#F7F2EC', border: '#E6DACD', text: '#1A120C', muted: '#7D6E61', empty: '#ECE3D8',
+    lv: ['#ECE3D8', '#FFD2BC', '#FF9A6B', '#FF6A33', '#C73E12'], accent: '#D9481A', onAccent: '#F4EFE9',
+    langs: ['#D9481A', '#FF9A6B', '#FFD2BC', '#7A2E10', '#A89A8C', '#DDD0C2'],
   },
   dark: {
-    card: '#140A0B', border: '#2B1618', text: '#F5E9E6', muted: '#9E817E', empty: '#241315',
-    lv: ['#241315', '#4D1B1F', '#82272C', '#C93C42', '#FF5A5E'], accent: '#FF5A5E', onAccent: '#140A0B',
-    langs: ['#FF5A5E', '#C9373D', '#7E2328', '#FFB3B0', '#8E7672', '#3A2426'],
+    card: '#0D0A08', border: '#2A1810', text: '#F4EFE9', muted: '#A89A8C', empty: '#18120E',
+    lv: ['#18120E', '#3D1E0F', '#7A2E10', '#C73E12', '#FF6A33'], accent: '#FF6A33', onAccent: '#060504',
+    langs: ['#FF6A33', '#C73E12', '#FFB089', '#7A2E10', '#A89A8C', '#3A2A20'],
   },
 };
 

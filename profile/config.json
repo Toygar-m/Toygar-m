@@ -11,7 +11,7 @@
   "about": [
     { "msg": "Full Stack Developer in the making" },
     { "msg": "Next.js • Fastify • TypeScript • PostgreSQL" },
-    { "msg": "building iha-arayuz & arayuz", "side": true },
+    { "msg": "building Arterm & Arterm-CLI in the open", "side": true },
     { "msg": "based in Turkey" },
     { "msg": "Always learning, always shipping." }
   ],
