@@ -370,7 +370,7 @@ await put('stack', stack);
 await put('stats', stats);
 await put('languages', languages);
 await put('streak', streak);
-for (const p of data.projects) await put(`project-${p.name}`, t => project(t, p));
+for (const p of data.projects) await put(`project-${p.name.replace('/', '-')}`, t => project(t, p));
 for (const [i, l] of cfg.links.entries()) await put(`link-${i}`, t => link(t, l, i));
 await put('footer', footer);
 
@@ -392,7 +392,7 @@ ${pic('stats', `Stats: ${data.stats.contributions} contributions, ${data.stats.c
 ${pic('languages', 'Languages: ' + data.languages.slice(0, 5).map(l => `${l.name} ${(l.pct * 100).toFixed(0)}%`).join(', '), '49%')}
 ${pic('streak', 'Contribution streak', '49%')}
 
-${pairs(data.projects, p => linked(p.url, pic(`project-${p.name}`, p.name, '49%')))}
+${pairs(data.projects, p => linked(p.url, pic(`project-${p.name.replace('/', '-')}`, p.name, '49%')))}
 
 ${cfg.links.map((l, i) => linked(l.url, pic(`link-${i}`, l.label, '32%'))).join('\n')}
 

@@ -6,13 +6,16 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="About" width="49%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Stack: TypeScript, React, Next.js, Node.js, Fastify, PostgreSQL, Python, C#, Docker, Linux, Firebase" width="49%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="Stats: 1423 contributions, 770 commits in the last 12 months" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="Stats: 1424 contributions, 771 commits in the last 12 months" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Languages: C 48%, Python 15%, C++ 15%, JavaScript 6%, TypeScript 6%" width="49%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution streak" width="49%"></picture>
 
-<a href="https://github.com/Toygar-m/iha-arayuz"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-iha-arayuz-dark.svg"><img src="profile/cards/project-iha-arayuz-light.svg" alt="iha-arayuz" width="49%"></picture></a>
-<a href="https://github.com/Toygar-m/arayuz"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-arayuz-dark.svg"><img src="profile/cards/project-arayuz-light.svg" alt="arayuz" width="49%"></picture></a>
+<a href="https://github.com/Arclude/Arterm"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-Arclude-Arterm-dark.svg"><img src="profile/cards/project-Arclude-Arterm-light.svg" alt="Arclude/Arterm" width="49%"></picture></a>
+<a href="https://github.com/Arclude/Arterm-CLI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-Arclude-Arterm-CLI-dark.svg"><img src="profile/cards/project-Arclude-Arterm-CLI-light.svg" alt="Arclude/Arterm-CLI" width="49%"></picture></a>
+<br>
+<a href="https://github.com/Arclude/claude-status-linux"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-Arclude-claude-status-linux-dark.svg"><img src="profile/cards/project-Arclude-claude-status-linux-light.svg" alt="Arclude/claude-status-linux" width="49%"></picture></a>
+<a href="https://github.com/Arclude/Arnotch"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-Arclude-Arnotch-dark.svg"><img src="profile/cards/project-Arclude-Arnotch-light.svg" alt="Arclude/Arnotch" width="49%"></picture></a>
 
 <a href="https://linkedin.com/in/toygar-malkoç-324335259"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg"><img src="profile/cards/link-0-light.svg" alt="LinkedIn" width="32%"></picture></a>
 <a href="mailto:tmalkoc94@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" alt="Email" width="32%"></picture></a>

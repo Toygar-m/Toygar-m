@@ -72,8 +72,14 @@ try {
   const days = user.contributionsCollection.contributionCalendar.weeks.flatMap(w => w.contributionDays)
     .map(d => ({ date: d.date, count: d.contributionCount }));
 
-  const projects = cfg.projects.map(name => pub.find(r => r.name === name)).filter(Boolean).map(r => ({
-    name: r.name, description: r.description || '', url: r.url, stars: r.stargazerCount,
+  // Projects: "repo" (own) or "owner/repo" (any public repo, e.g. an organization's).
+  const specs = cfg.projects.map(p => (p.includes('/') ? p : `${cfg.username}/${p}`).split('/'));
+  const projQ = `query{ ${specs.map(([o, n], i) => `p${i}: repository(owner:${JSON.stringify(o)}, name:${JSON.stringify(n)}){
+    nameWithOwner name description url isPrivate stargazerCount pushedAt primaryLanguage{ name } }`).join('\n')} }`;
+  const pd = specs.length ? await gql(projQ, {}) : {};
+  const projects = specs.map((_, i) => pd[`p${i}`]).filter(r => r && !r.isPrivate).map(r => ({
+    name: r.nameWithOwner.startsWith(cfg.username + '/') ? r.name : r.nameWithOwner,
+    description: r.description || '', url: r.url, stars: r.stargazerCount,
     language: r.primaryLanguage?.name || '', pushedAt: r.pushedAt,
   }));
 

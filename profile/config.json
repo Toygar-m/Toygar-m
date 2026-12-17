@@ -28,7 +28,7 @@
     { "name": "Linux", "icon": "linux" },
     { "name": "Firebase", "icon": "firebase" }
   ],
-  "projects": ["iha-arayuz", "arayuz"],
+  "projects": ["Arclude/Arterm", "Arclude/Arterm-CLI", "Arclude/claude-status-linux", "Arclude/Arnotch"],
   "excludeRepos": ["claude-code", "claw-code", "Toygar-m"],
   "privateLanguages": true,
   "links": [
