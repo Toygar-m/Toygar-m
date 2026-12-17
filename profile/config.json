@@ -1,0 +1,39 @@
+{
+  "username": "Toygar-m",
+  "name": "Toygar",
+  "role": "Full Stack Developer",
+  "tagline": "Always learning, always shipping.",
+  "location": "Turkey",
+  "avatar": {
+    "file": "profile/avatar.jpg",
+    "crop": { "left": 125, "top": 55, "size": 180 }
+  },
+  "about": [
+    { "msg": "Full Stack Developer in the making" },
+    { "msg": "Next.js • Fastify • TypeScript • PostgreSQL" },
+    { "msg": "building iha-arayuz & arayuz", "side": true },
+    { "msg": "based in Turkey" },
+    { "msg": "Always learning, always shipping." }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Fastify", "icon": "fastify" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Python", "icon": "python" },
+    { "name": "C#", "icon": "dotnet" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Firebase", "icon": "firebase" }
+  ],
+  "projects": ["iha-arayuz", "arayuz"],
+  "excludeRepos": ["claude-code", "claw-code", "Toygar-m"],
+  "privateLanguages": true,
+  "links": [
+    { "label": "LinkedIn", "handle": "toygar-malkoç", "url": "https://linkedin.com/in/toygar-malkoç-324335259", "icon": "linkedin" },
+    { "label": "Email", "handle": "tmalkoc94@gmail.com", "url": "mailto:tmalkoc94@gmail.com", "icon": "gmail" },
+    { "label": "GitHub", "handle": "@Toygar-m", "url": "https://github.com/Toygar-m", "icon": "github" }
+  ]
+}

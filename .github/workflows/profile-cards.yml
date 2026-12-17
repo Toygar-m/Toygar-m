@@ -1,0 +1,45 @@
+name: Profile cards
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # daily, 06:17 Turkey time
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "profile/**"
+      - "!profile/cards/**"
+      - "!profile/data.json"
+      - "package*.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Fetch numbers
+        # Optional secret PROFILE_TOKEN (read-only PAT) lets private repos count toward languages.
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+        run: node profile/fetch.mjs
+      - run: node profile/render.mjs
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md profile/cards profile/data.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update profile cards"
+          git push
