@@ -42,4 +42,6 @@ jobs:
           git add README.md profile/cards profile/data.json
           git diff --cached --quiet && exit 0
           git commit -m "Update profile cards"
+          # main may have moved during the run: replay on top, generated files win
+          git pull --rebase -X theirs origin main
           git push
