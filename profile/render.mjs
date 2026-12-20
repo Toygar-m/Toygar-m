@@ -94,10 +94,11 @@ async function fontFaces(svgBody) {
 async function svg(w, h, T, body) {
   const css = (await fontFaces(body)) +
     `text{font-family:JBM,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}` +
-    `.q{transform-box:fill-box;transform-origin:center;animation:q ${T}s cubic-bezier(.2,.8,.3,1) infinite both}` +
-    `.t{animation:t ${T}s ease infinite both}` +
-    `@keyframes q{0%{opacity:0;transform:scale(.25)}5%{opacity:1;transform:scale(1)}80%{opacity:1;transform:scale(1)}86%,100%{opacity:0;transform:scale(.25)}}` +
-    `@keyframes t{0%{opacity:0}6%,80%{opacity:1}86%,100%{opacity:0}}` +
+    // Entrance plays once, then the card stays put (T used to be the loop length).
+    `.q{transform-box:fill-box;transform-origin:center;animation:q .6s cubic-bezier(.2,.8,.3,1) both}` +
+    `.t{animation:t .7s ease both}` +
+    `@keyframes q{0%{opacity:0;transform:scale(.25)}100%{opacity:1;transform:scale(1)}}` +
+    `@keyframes t{0%{opacity:0}100%{opacity:1}}` +
     `@media (prefers-reduced-motion:reduce){.q,.t{animation:none}}`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><style>${css}</style>${body}</svg>\n`;
 }
