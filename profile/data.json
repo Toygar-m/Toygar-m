@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "fetchedAt": "2026-12-31T10:46:12.935Z",
+  "fetchedAt": "2027-01-01T10:58:28.833Z",
   "login": "Toygar-m",
   "joined": "2023-02-21T16:19:28Z",
   "followers": 8,
@@ -1487,6 +1487,10 @@
     },
     {
       "date": "2026-12-31",
+      "count": 0
+    },
+    {
+      "date": "2027-01-01",
       "count": 0
     }
   ],
